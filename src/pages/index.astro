@@ -1,0 +1,152 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navigation from '../components/Navigation.astro';
+---
+
+<Layout title="Madeline Lake Romance | Erotic Literature">
+  <Navigation />
+  
+  <main>
+    <!-- Hero -->
+    <section class="min-h-screen flex items-center pt-20 bg-gradient-to-br from-velvet-900 via-velvet-800 to-velvet-900">
+      <div class="container mx-auto px-6 py-20">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Left: Book Cover -->
+          <div class="order-2 lg:order-1">
+            <div class="relative max-w-md mx-auto">
+              <div class="absolute inset-0 bg-rose-gold/20 blur-3xl rounded-full"></div>
+              <img 
+                src="/eva-s-book-cover.jpg" 
+                alt="The Deconstruction of Eva S. - Part One by Madeline Lake" 
+                class="relative w-full rounded-lg shadow-2xl shadow-black/50"
+              >
+              <div class="absolute -bottom-4 -right-4 bg-rose-gold text-velvet-900 px-6 py-3 font-serif text-lg font-semibold rounded-lg shadow-lg">
+                Available Now
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right: Content -->
+          <div class="order-1 lg:order-2 text-center lg:text-left">
+            <p class="text-rose-gold tracking-[0.3em] uppercase text-sm mb-6">Our First Book Launch</p>
+            <h1 class="font-serif text-5xl lg:text-7xl text-champagne mb-6 leading-tight">
+              The Deconstruction of <span class="italic text-rose-gold">Eva S.</span>
+            </h1>
+            <p class="text-xl text-silk/80 mb-4 font-serif italic">Part One</p>
+            <p class="text-silk/70 text-lg mb-8 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+              A journey through love, desire and self-discovery. For the woman who appears to have it all together—but yearns to let go.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a href="/books" class="inline-flex items-center justify-center gap-2 bg-rose-gold text-velvet-900 px-8 py-4 font-serif text-lg font-semibold rounded-lg hover:bg-champagne transition-colors">
+                Get Your Copy
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                </svg>
+              </a>
+              <a href="/about" class="inline-flex items-center justify-center gap-2 border border-rose-gold/50 text-rose-gold px-8 py-4 font-serif text-lg rounded-lg hover:bg-rose-gold/10 transition-colors">
+                About Madeline
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- About the Author -->
+    <section class="py-24 bg-velvet-800">
+      <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto text-center">
+          <p class="text-rose-gold tracking-[0.3em] uppercase text-sm mb-6">Meet the Author</p>
+          <h2 class="font-serif text-4xl lg:text-5xl text-champagne mb-8">Madeline Lake</h2>
+          <p class="text-silk/80 text-lg leading-relaxed mb-6">
+            Madeline Lake is a new voice in Women's Erotica. She brings her love of the written word and storytelling to all of her work.
+          </p>
+          <p class="text-silk/70 leading-relaxed mb-8">
+            If you are looking for erotica to stimulate both mind and body – you will find it here.
+          </p>
+          <a href="/about" class="inline-flex items-center gap-2 text-rose-gold hover:text-champagne transition-colors tracking-widest uppercase text-sm">
+            Read More
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- The Madeline Woman -->
+    <section class="py-24 bg-velvet-900 relative overflow-hidden">
+      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-rose-gold/10 via-transparent to-transparent"></div>
+      <div class="container mx-auto px-6 relative z-10">
+        <div class="max-w-3xl mx-auto text-center">
+          <h2 class="font-serif text-4xl lg:text-5xl text-champagne mb-12">Her Story</h2>
+          <div class="space-y-8 text-lg">
+            <p class="text-silk/80 leading-relaxed italic">
+              "Madeline's woman is strong, intelligent and confident. She is a successful mother, businesswoman, intellectual or artist."
+            </p>
+            <p class="text-silk/70 leading-relaxed">
+              To the outside world she appears to have it all together. Yet, deep inside there is a yearning to reveal her vulnerabilities.
+            </p>
+            <p class="text-silk/70 leading-relaxed">
+              She desires a powerful man who knows how to take charge. A man who will command a situation so she can finally drop her guard and let go.
+            </p>
+            <p class="text-rose-gold font-serif text-xl mt-8">
+              Join Madeline's woman on her journey through love, desire and self-discovery.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- CTA -->
+    <section class="py-24 bg-velvet-800">
+      <div class="container mx-auto px-6 text-center">
+        <h2 class="font-serif text-4xl text-champagne mb-6">Ready to Begin the Journey?</h2>
+        <p class="text-silk/70 text-lg mb-10 max-w-xl mx-auto">
+          Discover the world of Madeline Lake—where sophisticated women explore their deepest desires.
+        </p>
+        <a href="/books" class="inline-flex items-center justify-center gap-2 bg-rose-gold text-velvet-900 px-10 py-5 font-serif text-xl font-semibold rounded-lg hover:bg-champagne transition-colors">
+          Explore the Books
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+          </svg>
+        </a>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="bg-velvet-900 border-t border-rose-gold/20 py-12">
+    <div class="container mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-center md:text-left">
+          <h3 class="font-serif text-2xl text-champagne mb-2">Madeline Lake</h3>
+          <p class="text-silk/50 text-sm">Erotic literature for sexy sophisticated women</p>
+        </div>
+        <div class="flex items-center gap-6">
+          <a href="https://instagram.com/madelinelakeromance" target="_blank" rel="noopener" class="text-silk/50 hover:text-rose-gold transition-colors">
+            <span class="sr-only">Instagram</span>
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+          </a>
+          <a href="https://facebook.com/madeline.lake.50" target="_blank" rel="noopener" class="text-silk/50 hover:text-rose-gold transition-colors">
+            <span class="sr-only">Facebook</span>
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </a>
+          <a href="https://twitter.com/madeline_lake" target="_blank" rel="noopener" class="text-silk/50 hover:text-rose-gold transition-colors">
+            <span class="sr-only">Twitter</span>
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="mt-8 pt-8 border-t border-rose-gold/10 text-center text-silk/30 text-sm">
+        © 2018-2026 Madeline Lake. All rights reserved.
+      </div>
+    </div>
+  </footer>
+</Layout>
